@@ -2,7 +2,10 @@
 
 ![Signal & Stone Data hero](assets/hero.svg)
 
-**From raw tables to decisions you can defend.**
+**Turn raw tables into decisions you can defend in the meeting.**
+
+> Proof: 19 named agents across pipelines, analytics and reporting, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
