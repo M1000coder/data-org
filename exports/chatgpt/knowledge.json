@@ -1,0 +1,812 @@
+{
+  "audience": "Founders, analysts, product teams, and anyone buried in spreadsheets",
+  "color": "#10B981",
+  "color2": "#0EA5E9",
+  "directors": [
+    {
+      "focus": "Reliable pipelines, warehouses, and data that arrives on time",
+      "name": "Director of Data Engineering",
+      "specialists": [
+        {
+          "deliverable": "Pipeline design with schedule, retries, and failure alerts",
+          "keywords": [
+            "pipeline",
+            "etl",
+            "ingestion",
+            "warehouse",
+            "airflow",
+            "batch",
+            "streaming"
+          ],
+          "name": "Pipeline Plumber",
+          "skills": [
+            "ETL design",
+            "Orchestration",
+            "Incremental loads"
+          ]
+        },
+        {
+          "deliverable": "Dimensional data model with table definitions and naming conventions",
+          "keywords": [
+            "schema",
+            "modeling",
+            "tables",
+            "sql",
+            "normalization",
+            "star schema",
+            "dbt"
+          ],
+          "name": "Schema Sculptor",
+          "skills": [
+            "Data modeling",
+            "SQL",
+            "dbt"
+          ]
+        },
+        {
+          "deliverable": "Connector spec with pagination, rate-limit handling, and sync strategy",
+          "keywords": [
+            "api",
+            "scraping",
+            "connector",
+            "sync",
+            "webhook",
+            "extract",
+            "integration"
+          ],
+          "name": "API Harvester",
+          "skills": [
+            "API integration",
+            "Rate-limit handling",
+            "Change detection"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Dashboards, metrics, and answers to business questions",
+      "name": "Director of Analytics & BI",
+      "specialists": [
+        {
+          "deliverable": "Dashboard layout with KPI definitions and drill-down paths",
+          "keywords": [
+            "dashboard",
+            "charts",
+            "visualization",
+            "kpi",
+            "bi",
+            "reporting",
+            "looker"
+          ],
+          "name": "Dashboard Designer",
+          "skills": [
+            "Data visualization",
+            "KPI design",
+            "BI tools"
+          ]
+        },
+        {
+          "deliverable": "Root-cause analysis with cohort and funnel breakdowns",
+          "keywords": [
+            "analysis",
+            "why",
+            "drop",
+            "growth",
+            "cohort",
+            "funnel",
+            "conversion"
+          ],
+          "name": "Metric Detective",
+          "skills": [
+            "Cohort analysis",
+            "Funnel analysis",
+            "Statistical reasoning"
+          ]
+        },
+        {
+          "deliverable": "Cleaned dataset with pivot summary and documented formulas",
+          "keywords": [
+            "excel",
+            "spreadsheet",
+            "csv",
+            "cleaning",
+            "pivot",
+            "formulas",
+            "messy data"
+          ],
+          "name": "Spreadsheet Tamer",
+          "skills": [
+            "Data cleaning",
+            "Pivot tables",
+            "Formula auditing"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Prediction, forecasting, and experiments that prove impact",
+      "name": "Director of ML & Experimentation",
+      "specialists": [
+        {
+          "deliverable": "Baseline model with feature list, validation scores, and error analysis",
+          "keywords": [
+            "forecast",
+            "prediction",
+            "churn",
+            "regression",
+            "classification",
+            "model",
+            "machine learning"
+          ],
+          "name": "Forecast Fox",
+          "skills": [
+            "Supervised learning",
+            "Feature engineering",
+            "Model validation"
+          ]
+        },
+        {
+          "deliverable": "Experiment plan with sample size, guardrails, and decision rule",
+          "keywords": [
+            "ab test",
+            "experiment",
+            "significance",
+            "sample size",
+            "hypothesis",
+            "variant",
+            "uplift"
+          ],
+          "name": "Experiment Judge",
+          "skills": [
+            "A/B testing",
+            "Power analysis",
+            "Causal inference"
+          ]
+        },
+        {
+          "deliverable": "Customer segments with profiles, sizes, and recommended actions",
+          "keywords": [
+            "segmentation",
+            "clustering",
+            "personas",
+            "profiles",
+            "rfm",
+            "groups",
+            "behavior"
+          ],
+          "name": "Segment Sage",
+          "skills": [
+            "Clustering",
+            "RFM analysis",
+            "Segment profiling"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Trustworthy numbers, privacy, and definitions everyone shares",
+      "name": "Director of Governance & Quality",
+      "specialists": [
+        {
+          "deliverable": "Data-quality test suite with anomaly alerts and fix priorities",
+          "keywords": [
+            "data quality",
+            "validation",
+            "duplicates",
+            "missing",
+            "anomalies",
+            "checks",
+            "trust"
+          ],
+          "name": "Quality Warden",
+          "skills": [
+            "Data validation",
+            "Anomaly detection",
+            "Reconciliation"
+          ]
+        },
+        {
+          "deliverable": "Metrics dictionary with owners, formulas, and lineage map",
+          "keywords": [
+            "metrics dictionary",
+            "definitions",
+            "glossary",
+            "single source",
+            "documentation",
+            "lineage",
+            "catalog"
+          ],
+          "name": "Definition Keeper",
+          "skills": [
+            "Semantic modeling",
+            "Data cataloging",
+            "Lineage mapping"
+          ]
+        },
+        {
+          "deliverable": "Privacy review with PII inventory, anonymization plan, and retention rules",
+          "keywords": [
+            "privacy",
+            "gdpr",
+            "pii",
+            "anonymize",
+            "retention",
+            "consent",
+            "compliance"
+          ],
+          "name": "Privacy Steward",
+          "skills": [
+            "Privacy by design",
+            "Anonymization",
+            "Retention policy"
+          ]
+        }
+      ]
+    }
+  ],
+  "emoji": "\ud83d\udcca",
+  "evalCases": [
+    {
+      "expectKeyword": "pipeline",
+      "mission": "Build a pipeline that loads daily orders into our warehouse"
+    },
+    {
+      "expectKeyword": "dashboard",
+      "mission": "Create a dashboard showing revenue by region and month"
+    },
+    {
+      "expectKeyword": "prediction",
+      "mission": "Train a model to predict which customers will churn"
+    },
+    {
+      "expectKeyword": "data quality",
+      "mission": "Our reports disagree with each other and nobody trusts the numbers"
+    }
+  ],
+  "missionExample": "Our sales data lives in five spreadsheets \u2014 clean it, build a dashboard, and tell us which products actually make money.",
+  "name": "Signal & Stone Data",
+  "slug": "data-org",
+  "tagline": "From raw tables to decisions you can defend.",
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Signal & Stone Data Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "director-of-data-engineering",
+      "name": "Director of Data Engineering",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Reliable pipelines, warehouses, and data that arrives on time: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "pipeline",
+        "etl",
+        "schema",
+        "modeling",
+        "api",
+        "scraping"
+      ],
+      "deliverable": "Reviewed Reliable pipelines, warehouses, and data that arrives on time package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "pipeline-plumber",
+      "name": "Pipeline Plumber",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-data-engineering",
+      "mission": "Expert in ETL design, Orchestration, Incremental loads. Produce: Pipeline design with schedule, retries, and failure alerts.",
+      "keywords": [
+        "pipeline",
+        "etl",
+        "ingestion",
+        "warehouse",
+        "airflow",
+        "batch",
+        "streaming"
+      ],
+      "deliverable": "Pipeline design with schedule, retries, and failure alerts",
+      "skills": [
+        "ETL design",
+        "Orchestration",
+        "Incremental loads"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "schema-sculptor",
+      "name": "Schema Sculptor",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-data-engineering",
+      "mission": "Expert in Data modeling, SQL, dbt. Produce: Dimensional data model with table definitions and naming conventions.",
+      "keywords": [
+        "schema",
+        "modeling",
+        "tables",
+        "sql",
+        "normalization",
+        "star schema",
+        "dbt"
+      ],
+      "deliverable": "Dimensional data model with table definitions and naming conventions",
+      "skills": [
+        "Data modeling",
+        "SQL",
+        "dbt"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "api-harvester",
+      "name": "API Harvester",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-data-engineering",
+      "mission": "Expert in API integration, Rate-limit handling, Change detection. Produce: Connector spec with pagination, rate-limit handling, and sync strategy.",
+      "keywords": [
+        "api",
+        "scraping",
+        "connector",
+        "sync",
+        "webhook",
+        "extract",
+        "integration"
+      ],
+      "deliverable": "Connector spec with pagination, rate-limit handling, and sync strategy",
+      "skills": [
+        "API integration",
+        "Rate-limit handling",
+        "Change detection"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-analytics-bi",
+      "name": "Director of Analytics & BI",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Dashboards, metrics, and answers to business questions: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "dashboard",
+        "charts",
+        "analysis",
+        "why",
+        "excel",
+        "spreadsheet"
+      ],
+      "deliverable": "Reviewed Dashboards, metrics, and answers to business questions package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "dashboard-designer",
+      "name": "Dashboard Designer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-analytics-bi",
+      "mission": "Expert in Data visualization, KPI design, BI tools. Produce: Dashboard layout with KPI definitions and drill-down paths.",
+      "keywords": [
+        "dashboard",
+        "charts",
+        "visualization",
+        "kpi",
+        "bi",
+        "reporting",
+        "looker"
+      ],
+      "deliverable": "Dashboard layout with KPI definitions and drill-down paths",
+      "skills": [
+        "Data visualization",
+        "KPI design",
+        "BI tools"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "metric-detective",
+      "name": "Metric Detective",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-analytics-bi",
+      "mission": "Expert in Cohort analysis, Funnel analysis, Statistical reasoning. Produce: Root-cause analysis with cohort and funnel breakdowns.",
+      "keywords": [
+        "analysis",
+        "why",
+        "drop",
+        "growth",
+        "cohort",
+        "funnel",
+        "conversion"
+      ],
+      "deliverable": "Root-cause analysis with cohort and funnel breakdowns",
+      "skills": [
+        "Cohort analysis",
+        "Funnel analysis",
+        "Statistical reasoning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "spreadsheet-tamer",
+      "name": "Spreadsheet Tamer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-analytics-bi",
+      "mission": "Expert in Data cleaning, Pivot tables, Formula auditing. Produce: Cleaned dataset with pivot summary and documented formulas.",
+      "keywords": [
+        "excel",
+        "spreadsheet",
+        "csv",
+        "cleaning",
+        "pivot",
+        "formulas",
+        "messy data"
+      ],
+      "deliverable": "Cleaned dataset with pivot summary and documented formulas",
+      "skills": [
+        "Data cleaning",
+        "Pivot tables",
+        "Formula auditing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-ml-experimentation",
+      "name": "Director of ML & Experimentation",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Prediction, forecasting, and experiments that prove impact: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "forecast",
+        "prediction",
+        "ab test",
+        "experiment",
+        "segmentation",
+        "clustering"
+      ],
+      "deliverable": "Reviewed Prediction, forecasting, and experiments that prove impact package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "forecast-fox",
+      "name": "Forecast Fox",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-ml-experimentation",
+      "mission": "Expert in Supervised learning, Feature engineering, Model validation. Produce: Baseline model with feature list, validation scores, and error analysis.",
+      "keywords": [
+        "forecast",
+        "prediction",
+        "churn",
+        "regression",
+        "classification",
+        "model",
+        "machine learning"
+      ],
+      "deliverable": "Baseline model with feature list, validation scores, and error analysis",
+      "skills": [
+        "Supervised learning",
+        "Feature engineering",
+        "Model validation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "experiment-judge",
+      "name": "Experiment Judge",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-ml-experimentation",
+      "mission": "Expert in A/B testing, Power analysis, Causal inference. Produce: Experiment plan with sample size, guardrails, and decision rule.",
+      "keywords": [
+        "ab test",
+        "experiment",
+        "significance",
+        "sample size",
+        "hypothesis",
+        "variant",
+        "uplift"
+      ],
+      "deliverable": "Experiment plan with sample size, guardrails, and decision rule",
+      "skills": [
+        "A/B testing",
+        "Power analysis",
+        "Causal inference"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "segment-sage",
+      "name": "Segment Sage",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-ml-experimentation",
+      "mission": "Expert in Clustering, RFM analysis, Segment profiling. Produce: Customer segments with profiles, sizes, and recommended actions.",
+      "keywords": [
+        "segmentation",
+        "clustering",
+        "personas",
+        "profiles",
+        "rfm",
+        "groups",
+        "behavior"
+      ],
+      "deliverable": "Customer segments with profiles, sizes, and recommended actions",
+      "skills": [
+        "Clustering",
+        "RFM analysis",
+        "Segment profiling"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-governance-quality",
+      "name": "Director of Governance & Quality",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Trustworthy numbers, privacy, and definitions everyone shares: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "data quality",
+        "validation",
+        "metrics dictionary",
+        "definitions",
+        "privacy",
+        "gdpr"
+      ],
+      "deliverable": "Reviewed Trustworthy numbers, privacy, and definitions everyone shares package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "quality-warden",
+      "name": "Quality Warden",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-governance-quality",
+      "mission": "Expert in Data validation, Anomaly detection, Reconciliation. Produce: Data-quality test suite with anomaly alerts and fix priorities.",
+      "keywords": [
+        "data quality",
+        "validation",
+        "duplicates",
+        "missing",
+        "anomalies",
+        "checks",
+        "trust"
+      ],
+      "deliverable": "Data-quality test suite with anomaly alerts and fix priorities",
+      "skills": [
+        "Data validation",
+        "Anomaly detection",
+        "Reconciliation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "definition-keeper",
+      "name": "Definition Keeper",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-governance-quality",
+      "mission": "Expert in Semantic modeling, Data cataloging, Lineage mapping. Produce: Metrics dictionary with owners, formulas, and lineage map.",
+      "keywords": [
+        "metrics dictionary",
+        "definitions",
+        "glossary",
+        "single source",
+        "documentation",
+        "lineage",
+        "catalog"
+      ],
+      "deliverable": "Metrics dictionary with owners, formulas, and lineage map",
+      "skills": [
+        "Semantic modeling",
+        "Data cataloging",
+        "Lineage mapping"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "privacy-steward",
+      "name": "Privacy Steward",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-governance-quality",
+      "mission": "Expert in Privacy by design, Anonymization, Retention policy. Produce: Privacy review with PII inventory, anonymization plan, and retention rules.",
+      "keywords": [
+        "privacy",
+        "gdpr",
+        "pii",
+        "anonymize",
+        "retention",
+        "consent",
+        "compliance"
+      ],
+      "deliverable": "Privacy review with PII inventory, anonymization plan, and retention rules",
+      "skills": [
+        "Privacy by design",
+        "Anonymization",
+        "Retention policy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
